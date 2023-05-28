@@ -13,8 +13,8 @@
 5.# Finding duplicate elements in an array.
 [arrayduplication.txt](https://github.com/P-Odd-2022/DSA_4th_sem_d_div_228/files/11585153/arrayduplication.txt)
 
-6.Symmetric matrix.
+6.# Symmetric matrix.
 [matrixsym.txt](https://github.com/P-Odd-2022/DSA_4th_sem_d_div_228/files/11585156/matrixsym.txt)
 
-7.Linked list operation.
+7.# Linked list operation.
 [linkedlistevaluation.txt](https://github.com/P-Odd-2022/DSA_4th_sem_d_div_228/files/11585160/linkedlistevaluation.txt)
